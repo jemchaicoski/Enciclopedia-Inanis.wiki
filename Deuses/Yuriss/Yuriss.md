@@ -1,4 +1,4 @@
-![[Yuriss.png]]
+[[/Imagens/Yuriss.png]]
 ## Contos
 - [[A Promessa Quebrada]]
 ## Criação
