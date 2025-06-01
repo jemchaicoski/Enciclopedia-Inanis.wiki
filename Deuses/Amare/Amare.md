@@ -1,4 +1,4 @@
-![[Imagens/Amare.png]]
+![[/Imagens/Amare.png]]
 
 [[Amare]] foi a deusa responsável pelo ímpeto da criação dos mortais, ela juntamente com [[Dolor]] e [[Ânimo]] estruturaram cada ser da criação, Dolor se especializou no [[Corpo]] de cada mortal, Ânimo criou a [[Mente]] e Amare os deu suas vontades através de uma matéria parecida com a [[Alma]] criada por [[Requiem]], posteriormente ambas se tornaram uma se transformando da alma dos mortais, Amare também criou tudo que os circunda para permitir que as raças poderiam viver em abundância. Não bastando ser a deusa cujo teria gastado maior parte de seu poder durante a criação ela também decidiu abrir mão do que era mais importante para ela, chegando a ser algo incompreensível para todos os outros deuses, ela deu sua própria vida para sustentar [[Nova Collatio]]. 
 
