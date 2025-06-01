@@ -1,4 +1,4 @@
-![[Einsoph.png]]
+[[/Imagens/Einsoph.png]]
 
 [[Amare]] criou a primeira árvore a já ter existido. Foi nomeada [[Einsoph de Infinitas Raízes]]. Ela foi criada tão grande quanto o tamanho de 10 montanhas de altura, 6 montanhas de largura e mais 15 montanhas de profundidade. Foi alocada em terras fora de [[Collatio]], e lá continuou o seu desenvolvimento. Einsoph é tão rica em [[Magia Primordial]] que seus frutos, ramos, galhos e tronco transbordam de poder. Ela provém todo o tipo de magia primordial para aqueles que conseguem manipulá-la, independente da forma que encontraram de fazer isso.
  
