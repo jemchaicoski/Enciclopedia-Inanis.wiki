@@ -6,6 +6,3 @@
 
 ### Deuses
 - [[Amare]]
-
-### Teste
-- [[Teste]]
