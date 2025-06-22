@@ -1,9 +1,15 @@
-## **Início**
-  - [Home](Home)
+## [Home](Home)
 
-## **Deuses**
-  - [Amare](Amare)
-  - [Dolor](Dolor)
 
-## **Personagens**
-  - [Alcooliner Allanttar](Alcooliner-Allanttar)
+<details>
+<summary>🕍<strong>Deuses</strong></summary>
+  
+- [Amare](Amare)
+- [Dolor](Dolor)
+</details>
+
+<details>
+<summary>👤 <strong>Personagens</strong></summary>
+  
+- [Alcooliner Allanttar](Alcooliner-Allanttar)
+</details>
