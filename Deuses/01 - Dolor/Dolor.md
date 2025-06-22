@@ -1,9 +1,9 @@
+<img src="https://github.com/jemchaicoski/Enciclopedia-Inanis/blob/master/Imagens/Dolor.png" width="400">
+
 ## Nomes
 - Comum: [[Dolor]], a angústia gélida.
 - Élfico: Poen.
 - Anão: Iara.
-
-IMAGEM DOLOR
 
 Reverenciada como a Rainha do Gelo e Deusa da Dor e da Carne, Dolor reina absoluta sobre as desolações congeladas e sobre os sangue derramado. Seu domínio primordial é o frio que racha ossos e a agonia que congela a carne. Foi ela quem forjou os corpos mortais, não como dádiva, mas como parte da beleza do agonizar mortal. Da sua terrível criatividade nasceram os [[Coágulo]]s, abominações de carne viva e sangue gelado, que se arrastam como monumentos ambulantes ao sofrimento.
 
