@@ -1,9 +1,9 @@
-- **Início**
+## **Início**
   - [Home](Home)
 
-- **Deuses**
+## **Deuses**
   - [Amare](Amare)
   - [Dolor](Dolor)
 
-- **Personagens**
+## **Personagens**
   - [Alcooliner Allanttar](Alcooliner-Allanttar)
