@@ -6,3 +6,6 @@
 
 ### Deuses
 - [[Amare]]
+
+### Jogadores
+- [[Alcooliner Allanttar]]
