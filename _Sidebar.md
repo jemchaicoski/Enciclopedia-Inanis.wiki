@@ -3,12 +3,24 @@
 <details>
 <summary>🕍<strong>Deuses</strong></summary>
   
-- [Amare](Amare)
+- [Satus](Satus)
 - [Dolor](Dolor)
+- [Fiduciam](Fiduciam)
+- [Ânimo](Ânimo)
+- [Decipiat](Decipiat)
+- [Autem](Autem)
+- [Yuriss](Yuriss)
+- [Panache](Panache)
+- [Timor](Timor)
+- [Amare](Amare)
+- [Cupiditas](Cupiditas)
+- [Réquiem](Réquiem)
+- [Vehemes](Vehemes)
 </details>
 
 <details>
 <summary>👤 <strong>Personagens</strong></summary>
   
 - [Alcooliner Allanttar](Alcooliner-Allanttar)
+- [Bruni Damaris](Bruni-Damaris)
 </details>
