@@ -1,6 +1,6 @@
 🌑 Origem e História
 
-Os Desmortos surgiram no Reino de Kyan, localizado em um plano intermediário entre Nova Collate e o Velho Mundo (Inferus).
+Os Desmortos surgiram no Reino de Kyan, localizado em um plano intermediário entre Nova Collatio e o Velho Mundo (Inferus).
 
 A criação dos Desmortos ocorreu após o rei Lorak Ariak firmar um acordo com um “comerciante” misterioso. Em troca de informações sobre a origem das Sombras, o rei recebeu meios para proteger seu povo da invasão.
 

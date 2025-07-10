@@ -63,7 +63,7 @@ A ordem dos paladinos pode ser vista como braços da justiça de Yuriss, mas nã
 ## Contos
 - [[A Promessa Quebrada]]
 ## Criação
-- [[Aspecto]]
+- [[Criaturas/Aspectos/Aspecto]]
 - [[Discidium]]
 ## Artefatos
 ## Religião
