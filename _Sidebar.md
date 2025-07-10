@@ -11,4 +11,5 @@
 <summary>👤 <strong>Personagens</strong></summary>
   
 - [Alcooliner Allanttar](Alcooliner-Allanttar)
+- [Bruni Damaris](Bruni Damaris)
 </details>
