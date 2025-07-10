@@ -4,10 +4,18 @@
 <summary>🕍<strong>Deuses</strong></summary>
   
 - [Satus](Satus)
-- [Satus](Satus)
-- [Satus](Satus)
-- [Amare](Amare)
 - [Dolor](Dolor)
+- [Fiduciam](Fiduciam)
+- [Ânimo](Ânimo)
+- [Decipiat](Decipiat)
+- [Autem](Autem)
+- [Yuriss](Yuriss)
+- [Panache](Panache)
+- [Timor](Timor)
+- [Amare](Amare)
+- [Cupiditas](Cupiditas)
+- [Réquiem](Réquiem)
+- [Vehemes](Vehemes)
 </details>
 
 <details>
