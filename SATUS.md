@@ -13,8 +13,9 @@ Sua existência é teórica e sagrada, muitas vezes omitida dos textos tradicion
 Alguns estudiosos e devotos mais antigos acreditam que Satus se fragmentou ou foi dividido pelos próprios deuses para que a criação pudesse acontecer — corpo, mente e alma foram separados e atribuídos a Dolor, Ânimu e Requiem, respectivamente.
 
 É temido e reverenciado por algumas seitas, visto como a chave para a totalidade, ou o possível fim da divisão entre vida e morte.
+_________________________________________________________________
 
-Bruni descobriu que Satus é a origem da existência a partir de três fontes principais ao longo da sua jornada:
+**Bruni descobriu que Satus é a origem da existência a partir de três fontes principais ao longo da sua jornada:**
 
 ---
 
