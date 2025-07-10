@@ -9,7 +9,7 @@ Um ser sem nome e origem desconhecida encontrou esse lago. Seu corpo era imenso,
 
 **A Descoberta**
 
-O lago, agora refletindo a luz de seus olhos, mostrou-lhe o seu reflexo. Uma prova de sua própria existência e uma visão de seu próprio ser, que ainda era estranho para si mesmo. Olhando para seu reflexo, ficou fascinado e durante uma eternidade ficou ali observando, cada vez mais atento ao que enxergava e o que sentia. Conforme se comportava, seu reflexo também o fazia e após entender a sua outra metade, conhecer a luz e a sombra, observar tudo e ao mesmo tempo o nada, ele desenvolveu um propósito para si mesmo e se batizou de [[Satus]].
+O lago, agora refletindo a luz de seus olhos, mostrou-lhe o seu reflexo. Uma prova de sua própria existência e uma visão de seu próprio ser, que ainda era estranho para si mesmo. Olhando para seu reflexo, ficou fascinado e durante uma eternidade ficou ali observando, cada vez mais atento ao que enxergava e o que sentia. Conforme se comportava, seu reflexo também o fazia e após entender a sua outra metade, conhecer a luz e a sombra, observar tudo e ao mesmo tempo o nada, ele desenvolveu um propósito para si mesmo e se batizou de [[Satus, por Bruni]].
 
 **A Criação**
 
