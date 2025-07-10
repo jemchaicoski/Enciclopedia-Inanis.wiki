@@ -1,5 +1,4 @@
 [[/Imagens/Amare.png]]
-
 ## Contos
 - [Sacrifício de Amor](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Sacrif%C3%ADcio-de-Amor)
 
