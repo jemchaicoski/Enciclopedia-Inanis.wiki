@@ -5,7 +5,7 @@ Yuriss é o Deus da Justiça, uma entidade ancestral que representa a balança e
 ## Contos
 - [[A Promessa Quebrada]]
 ## Criação
-- [[Criaturas/Aspectos/Aspecto]]
+- [[Aspectos, por Bruni]]
 - [[Discidium]]
 ## Artefatos
 ## Religião
