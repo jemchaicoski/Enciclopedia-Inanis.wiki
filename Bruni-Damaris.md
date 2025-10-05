@@ -1,1 +1,0 @@
-[Amare por Bruni]("https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Amare por Bruni")
