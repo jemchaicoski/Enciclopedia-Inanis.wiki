@@ -4,7 +4,7 @@
 
 ✨ Ânimo – Deus da Magia
 
-Domínio: Magia, mente, invenções, sabedoria criativa e poder arcano.
+Domínio: Magia, Mente, invenções, sabedoria criativa e poder arcano.
 
 Símbolo: Geralmente representado por uma espiral de energia ou um olho etéreo entre estrelas.
 
