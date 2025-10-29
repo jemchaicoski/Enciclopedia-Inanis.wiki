@@ -1,2 +1,2 @@
-[Seção 19 introdução](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Se%C3%A7%C3%A3o-19-introdu%C3%A7%C3%A3o)
+[Sessão 19 introdução por Jax](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Se%C3%A7%C3%A3o-19-introdu%C3%A7%C3%A3o)
 [Sessão 22 por Jax](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Se%C3%A7%C3%A3o-22-por-Jax)
