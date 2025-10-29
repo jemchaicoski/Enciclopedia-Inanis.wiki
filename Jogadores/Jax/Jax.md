@@ -1,2 +1,2 @@
-[Sessão 19 introdução por Jax](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Sess%C3%A3o-19-introdu%C3%A7%C3%A3o-por-Jax)
-[Sessão 22 por Jax](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Sess%C3%A3o-22-por-Jax)
+- [Sessão 19 introdução por Jax](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Sess%C3%A3o-19-introdu%C3%A7%C3%A3o-por-Jax)
+- [Sessão 22 por Jax](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Sess%C3%A3o-22-por-Jax)
