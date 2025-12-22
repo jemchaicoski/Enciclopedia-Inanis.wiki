@@ -1,4 +1,8 @@
 # imagem do deus
+## Nomes
+- Comum: Nome.
+- Élfico: Galês.
+- Anão: Javanês.
 ## Contos
 - Feito 1
 - Feito 2
