@@ -1,12 +1,12 @@
-# imagem do deus
+<img width="375" height="475" alt="Fiduciam" src="https://github.com/user-attachments/assets/bd90656b-f82b-4c16-a60d-30202c750cdc" />
+
 ## Nomes
 - Comum: Fiduciam, o esperançoso.
 - Élfico: Gobaiath.
 - Anão: Pangareth.
 ## Contos
 - [[A Promessa Quebrada]]
-- Feito 2
-- Feito 3
+
 ## Criação
 - Anjo
 - Virtude
