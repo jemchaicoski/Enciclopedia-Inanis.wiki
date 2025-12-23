@@ -1,4 +1,5 @@
-imagem
+<img width="735" height="396" alt="Ânimo" src="https://github.com/user-attachments/assets/5eb9cd1a-1626-4e68-9bc9-2c029c987347" />
+
 ## Nomes
 - Comum: Ânimo, o Sábio.
 - Élfico: Gwybodaeth.
