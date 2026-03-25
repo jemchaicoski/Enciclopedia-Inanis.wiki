@@ -33,6 +33,20 @@
 </details>
 
 <details>
+<summary>📜 <strong>Documentos</strong></summary>
+  
+- [O Sepultar dos Céus - 1](O-Sepultar-dos-Ceús-‐-1)
+- [O Sepultar dos Céus - 2](O-Sepultar-dos-Ceús-‐-2)
+</details>
+
+<details>
+<summary>⚔ Equipamentos <strong>Documentos</strong></summary>
+  
+- [Matadora de Deuses](Matadora-de-Deuses)
+- [Matadora de Deuses Selada](Matadora-de-Deuses-Selada)
+</details>
+
+<details>
 <summary>👤 <strong>Personagens</strong></summary>
   
 - [Alcooliner Allanttar](Alcooliner-Allanttar)
@@ -41,10 +55,4 @@
 </details>
 </details>
 
-<details>
-<summary>📜 <strong>Documentos</strong></summary>
-  
-- [O Sepultar dos Céus - 1](O-Sepultar-dos-Ceús-‐-1)
-- [O Sepultar dos Céus - 2](O-Sepultar-dos-Ceús-‐-2)
-</details>
 </details>
