@@ -1,4 +1,5 @@
-![[Pasted image 20260324224343.png| 400]]
+<img width="366" height="810" alt="Pasted image 20260324224343" src="https://github.com/user-attachments/assets/cf4218fe-a205-458d-9795-9587ee9c4c4a" />
+
 
 **Tipo**: Arma
 **Custo:** Inestimável
