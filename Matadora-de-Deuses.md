@@ -1,9 +1,10 @@
 <img width="736" height="735" alt="Pasted image 20251026124615" src="https://github.com/user-attachments/assets/f325561c-86a6-43d2-baa5-cd62c0ed777f" />
+<br><br/>
 
-**Tipo**: Arma
-**Custo:** Inestimável
-**Raridade:** Lendário
-**Atributos Requeridos:** 13 força ou Agilidade, e 13 de Vontade
+**Tipo**: Arma <br><br/>
+**Custo:** Inestimável <br><br/>
+**Raridade:** Lendário <br><br/>
+**Atributos Requeridos:** 13 força ou Agilidade, e 13 de Vontade <br><br/>
 
 #### Descrição Visual:  
 Uma espada de 1 mão e meia refinada forjada estilo damasco, adornada com detalhes e gravuras remetendo sua origem na [[Forja da Lâmina Matadora]], ela libera uma luz preta e branca semelhante a fogo e névoa que se mistura gradualmente pela lâmina.
