@@ -1,10 +1,10 @@
 <img width="366" height="810" alt="Pasted image 20260324224343" src="https://github.com/user-attachments/assets/cf4218fe-a205-458d-9795-9587ee9c4c4a" />
+<br><br/>
 
-
-**Tipo**: Arma
-**Custo:** Inestimável
-**Raridade:** Lendário
-**Atributos Requeridos:** 13 força ou Agilidade, e 13 de Vontade
+**Tipo**: Arma <br><br/>
+**Custo:** Inestimável <br><br/>
+**Raridade:** Lendário <br><br/>
+**Atributos Requeridos:** 13 força ou Agilidade, e 13 de Vontade <br><br/>
 
 #### Descrição Visual:  
 Uma espada que contém uma bainha enrolada em trapos brancos sujos, de guarda simples mas com uma construção robusta, uma típica espada de 1 mão e meia, sua lâmina parece cega e usada, mas a sua aparência não representa o quão mortal ela realmente é.
