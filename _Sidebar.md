@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary>⚔ Equipamentos <strong>Documentos</strong></summary>
+<summary>⚔ <strong>Equipamentos</strong></summary>
   
 - [Matadora de Deuses](Matadora-de-Deuses)
 - [Matadora de Deuses Selada](Matadora-de-Deuses-Selada)
