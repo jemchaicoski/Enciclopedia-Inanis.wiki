@@ -9,9 +9,9 @@
 <details>
 <summary>🐲 <strong>Criaturas</strong></summary>
 
-- [Aspecto](Aspecto)
-- [Desmorto](Desmorto)
-- [Sombra](Sombra)
+- [Aspecto](Enciclopedia/Criaturas/Aspectos/Aspecto.md)
+- [Desmorto](Desmorto.md)
+- [Sombra](Sombra.md)
 </details>
 
 <details>
