@@ -46,7 +46,7 @@ O alvo selecionado fica vinculado ao portador da [[Matadora de Deuses]] e durant
 
 ### Poder: Golpe do Vazio
 - Você poderá usar 1 ação para iniciar um Golpe do Vazio, ao fazer isso gaste um uso de magia , esse golpe precisa ser carregado por vários segundos, mas tem potencial de causar grande estrago. Ao iniciar o Golpe o portador sente a própria essência sendo usada como parte do ataque, a arma incompleta exige um preço caro mas compensador, o dano do ataque é igual ao dano da arma + 1d6 + 1d6 de dano por nível de magia usado para iniciar o golpe (no minimo 1d6), ao iniciar o ataque o portador poderá escolher entre atacar imediatamente ou carregar o ataque.
-- **Dano:** Causa 1d6 de dano adicional ao da arma + 1d6 por nível de magia (1d +2 + 1d6 + 1d6 por nível da magia) + (2d6 por turno concentrado).
+- **Dano:** Causa 1d6 de dano adicional ao da arma + 1d6 por nível de magia (1d6 +2 + 1d6 + 1d6 por nível da magia) + (2d6 por turno concentrado).
 - **Carregamento:** Ao decidir carregar o ataque voce deve gastar sua ação se concentrando e gastando 1 uso de magia qualquer, ao fazer isso voce adiciona 2d6 de dano ao dano final do ataque, voce poderá se concentrar por 3 turnos no máximo, cada turno concentrado adiciona 1 boon no ataque Golpe do Vazio.
 - **Golpe do Vazio**: Ataque causa dano Vazio, que ignora Resistencia.
 - **Preso no Vazio**: Enquanto se concentra neste golpe você não poderá andar mesmo em turnos lentos, ao invés disso quando decidir usar seu ataque você poderá se movimentar seu deslocamento igual a um numero de turnos que tenha se concentrado, mesmo em um turno rápido.
