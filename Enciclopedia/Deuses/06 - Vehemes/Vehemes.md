@@ -1,3 +1,7 @@
+
+<img width="564" height="846" alt="Vehemes" src="https://github.com/user-attachments/assets/edde2285-1cb6-4fea-b675-f434038d6919" />
+
+
 Vehemes é a manifestação primordial do caos. Após a percepção do Lago da Criação por Satus, foi ele quem tomou para si aquelas águas, agitando-as e transformando-as no Mar Caótico, um domínio onde nenhuma lei, direção ou lógica permanece absoluta.
 
 O Mar Caótico existe como uma extensão de sua própria natureza. Suas correntezas jamais seguem o mesmo caminho, conduzindo embarcações para destinos impossíveis ou lugares que talvez jamais existam novamente. Navegar por suas águas significa abandonar qualquer expectativa de controle.
