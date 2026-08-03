@@ -1,4 +1,7 @@
-[[/Imagens/Amare.png]]
+
+<img width="564" height="564" alt="Amare" src="https://github.com/user-attachments/assets/f847a749-56a4-475c-b8c5-a19a1aa42639" />
+
+
 ## Contos
 - [Sacrifício de Amor](https://github.com/jemchaicoski/Enciclopedia-Inanis/wiki/Sacrif%C3%ADcio-de-Amor)
 
