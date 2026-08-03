@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"38105a0b48913c07","type":"text","text":"# [[Herbônia]]\n- Terras abençoadas pela própria [[Amare]]\n- Lar dos [[Alto Elfo]] \n- Reino da [[Floresta dos Brotos Primordiais]]\n- Reino das [[Besta mística]]","x":-160,"y":-40,"width":520,"height":400,"color":"5"},
+		{"id":"af766b4c296d11f2","type":"text","text":"Economia:\n- A base de sua economia se baseia nas manufaturas mágicas que são feitas pelos [[Alto Elfo]].\n- Povo mais isolado que o comum, mas ainda sim comercializam com certos grupos parceiros.\n","x":-720,"y":400,"width":520,"height":460,"color":"1"},
+		{"id":"f17de66b5252c9f7","type":"text","text":"Religião:\nEles são extremamente ligados a [[Amare]], mas diferentes do anões eles valorizam a vida nas florestas, quase todos os [[Alto Elfo]] são seguidores da filosofia da [[Brotos de Einsoph]].","x":400,"y":400,"width":520,"height":460,"color":"2"},
+		{"id":"c711b96709971e62","type":"text","text":"Tecnologia:","x":-160,"y":880,"width":520,"height":460},
+		{"id":"610566870f911e1f","type":"text","text":"Magia:\n- Fada\n- Natureza\n- Fogo\n- Água\n","x":400,"y":880,"width":520,"height":460,"color":"6"},
+		{"id":"30786560706afef2","type":"text","text":"Fauna/Flora/Geografia:\n","x":-720,"y":880,"width":520,"height":460,"color":"4"},
+		{"id":"daf950b57eaca1ca","type":"text","text":"Governo:\n Governados pelo povo descendente dos elfos do leste de [[Collatio]], sempre valorizaram seus anciões e ainda hoje se mantém com as tradições antigas, o seu Governante recebe o título de [[Blaenor]] ele tem 7 conselheiros, cada um o ajuda com algum dos campos principais de seu governo, ele é reconhecido como líder por sua descendência.","x":-160,"y":400,"width":520,"height":460,"color":"4"},
+		{"id":"e199cef1de911d53","type":"file","file":"Imagens/bandeira-herbonia.png","x":-160,"y":-659,"width":520,"height":619}
+	],
+	"edges":[]
+}

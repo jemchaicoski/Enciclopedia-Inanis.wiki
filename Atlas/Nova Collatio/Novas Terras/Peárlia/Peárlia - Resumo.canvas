@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"38105a0b48913c07","type":"text","text":"# [[Peárlia]]\n- Primeiro refúgio dos que fugiram de [[Collatio]] com a abertura do [[Portão Negro]]\n- Fácil acesso ao [[Mar Caótico]]\n- População principalmente formada por [[Elfo do Mar]], [[Humano]] e alguns [[Tiefling Cinza]].","x":-160,"y":-40,"width":520,"height":400,"color":"5"},
+		{"id":"af766b4c296d11f2","type":"text","text":"Economia:\n- Tesouros provenientes do [[Mar Caótico]] são a principal economia de grandes centros de [[Peárlia]]\n- Pesca e venda de carne de monstros marinhos.\n- Produção de vinhos e ervas de receitas élficas milenares.","x":-720,"y":400,"width":520,"height":460,"color":"1"},
+		{"id":"daf950b57eaca1ca","type":"text","text":"Governo:\n Governados pelo povo descendente dos [[Elfos do Oeste]] do [[Velho Mundo]], uma teocracia.\n","x":-160,"y":400,"width":520,"height":460,"color":"4"},
+		{"id":"f17de66b5252c9f7","type":"text","text":"Religião:\nComo os próprios deuses guiaram os mortais até as [[Nova Collatio]] [[Peárlia]] é um país onde a fé é extremamente importante, [[Trindade Divina]] é a religião adotada pelo país, e através dela seu monarca lidera o seu povo.","x":400,"y":400,"width":520,"height":460,"color":"2"},
+		{"id":"c711b96709971e62","type":"text","text":"Tecnologia:\nA principal tecnologia de [[Peárlia]] é a naval, seus barcos de madeira de [[Árvore de Carvalho Pérola]] são extremamente resistentes e velozes, seu conhecimento de navegação é impar dentre todos os outros reinos, e sua pesca é curiosa, utilizando de artefatos únicos para capturar criaturas enormes.","x":-160,"y":880,"width":520,"height":460,"color":"5"},
+		{"id":"610566870f911e1f","type":"text","text":"Magia:\nA [[Trindade Divina]] traz consigo a conhecimento de poderes divinos, os domínios de magia dominados pelos conjuradores de [[Peárlia]] são: \n- Água\n- Ar\n- Teurgia \n- Ordem \n- Vida.","x":400,"y":880,"width":520,"height":460,"color":"6"},
+		{"id":"30786560706afef2","type":"text","text":"Fauna/Flora/Geografia:\n- Fauna de [[Peárlia]] foram formadas a partir das criações de [[Kedinton]], suas quimeras popularam o país rapidamente e formam uma biodiversidade única.\n- Flora de [[Peárlia]] tem como destaque as antigas [[Árvore de Carvalho Pérola]] trazidas do [[Velho Mundo]] pelos prórprios [[Elfo do Mar]]\n- O terreno de [[Peárlia]] é baixo em seus litorais, mas quanto mais ao centro você se direciona maiores são as altitudes, chegando próximos de 3km de altura  ","x":-720,"y":880,"width":520,"height":460,"color":"4"},
+		{"id":"6a047db8a8f751f2","type":"file","file":"Imagens/bandeira-pearlia.png","x":-320,"y":-480,"width":916,"height":440}
+	],
+	"edges":[]
+}

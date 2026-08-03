@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"38105a0b48913c07","type":"text","text":"# [[Anárlia]]\n","x":-160,"y":-40,"width":520,"height":400,"color":"5"},
+		{"id":"af766b4c296d11f2","type":"text","text":"Economia:\n]]\n","x":-720,"y":400,"width":520,"height":460,"color":"1"},
+		{"id":"f17de66b5252c9f7","type":"text","text":"Religião:\n","x":400,"y":400,"width":520,"height":460,"color":"2"},
+		{"id":"c711b96709971e62","type":"text","text":"Tecnologia:\n","x":-160,"y":880,"width":520,"height":460},
+		{"id":"610566870f911e1f","type":"text","text":"Magia:\n\n","x":400,"y":880,"width":520,"height":460,"color":"6"},
+		{"id":"30786560706afef2","type":"text","text":"Fauna/Flora/Geografia:\n","x":-720,"y":880,"width":520,"height":460,"color":"4"},
+		{"id":"1a45149b86db1212","type":"text","text":"Submundo:\n","x":-160,"y":1380,"width":520,"height":460,"color":"#3c2541"},
+		{"id":"daf950b57eaca1ca","type":"text","text":"Governo:\n","x":-160,"y":400,"width":520,"height":460,"color":"4"},
+		{"id":"ae9eb69dbf8c824f","type":"file","file":"Imagens/bandeira-anarlia.png","x":-160,"y":-659,"width":520,"height":619}
+	],
+	"edges":[]
+}

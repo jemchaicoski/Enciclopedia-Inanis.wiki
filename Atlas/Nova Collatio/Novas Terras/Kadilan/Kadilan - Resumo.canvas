@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"38105a0b48913c07","type":"text","text":"# [[Kadilan]]\n- Parte das primeiras terras do [[Grande Continente]] a serem colonizadas\n- Terras que fazem divisa com a [[Planície do Álgido Boreal]]\n- Possuem o [[Geloaço]]\n- População principalmente formada por [[Humano]]s, [[Anão]]s e [[Halfling]]s.","x":-160,"y":-40,"width":520,"height":400,"color":"5"},
+		{"id":"af766b4c296d11f2","type":"text","text":"Economia:\n- Comercializam pouco e buscam sustento das próprias terras, eles tem um ótimo relacionamento com [[Malleator]] e trocam metais preciosos e outros recursos com os anões.\n","x":-720,"y":400,"width":520,"height":460,"color":"1"},
+		{"id":"f17de66b5252c9f7","type":"text","text":"Religião:\nSeguem uma religião que teve origem recente, os [[Devotos do Destino]] buscam seu propósito através de orações ao céu aberto, orando a [[Siryus, encarnação da justiça]] e aos [[Celestial]]s para que os mostrem seu caminho.\n\nOutros ainda seguem a [[Trindade Divina]] devido a influência de [[Peárlia]].","x":400,"y":400,"width":520,"height":460,"color":"2"},
+		{"id":"c711b96709971e62","type":"text","text":"Tecnologia:\n- [[Geloaço]], usado na produção de armas e outros utensílios\n- Druidas utilizam da magia Primitiva para se aproximar da natureza e invocar o poder [[Arbora]] e outros [[Espírito]]s de [[Amare]].\n- Estudiosos buscam entender os [[Celestial]]s e sua relação com o destino dos mortais, assim desenvolveram excelentes telescópios e outros equipamentos relacionados a luz e a previsão do futuro.","x":-160,"y":880,"width":520,"height":460},
+		{"id":"610566870f911e1f","type":"text","text":"Magia:\n- Primitiva\n- Celestial\n- Adivinhação\n- Proibida\n- Invocação\n","x":400,"y":880,"width":520,"height":460,"color":"6"},
+		{"id":"30786560706afef2","type":"text","text":"Fauna/Flora/Geografia:\n- Maior parte de seu território fica em uma tundra gélida, durante o ano existe pouca disparidade de temperaturas, principalmente mais ao norte de [[Kadilan]], onde a [[Planície do Álgido Boreal]] toma conta de seu território.","x":-720,"y":880,"width":520,"height":460,"color":"4"},
+		{"id":"18ad6496b6dafc3e","type":"file","file":"Imagens/bandeira-kadilan.png","x":-160,"y":-687,"width":520,"height":647},
+		{"id":"daf950b57eaca1ca","type":"text","text":"Governo:\n Monarquia absolutista, herdeiros da linhagem de [[Aarthas, o Arauto da Justiça]] e devotos a antigos costumes que honram suas ações até hoje, mesmo que aceitem que seu futuro está nas estrelas.","x":-160,"y":400,"width":520,"height":460,"color":"4"}
+	],
+	"edges":[]
+}
