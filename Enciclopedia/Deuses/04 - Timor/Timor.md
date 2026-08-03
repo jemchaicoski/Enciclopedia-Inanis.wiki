@@ -1,3 +1,7 @@
+
+<img width="563" height="758" alt="Timor" src="https://github.com/user-attachments/assets/3b3814dd-0852-4036-8b30-b0b3e972f351" />
+
+
 Timor é a manifestação primordial do medo. Entre todos os instintos herdados de Satus, nenhum é tão antigo, honesto ou inevitável quanto aquele que impulsiona uma criatura a preservar a própria existência. Para Timor, todo ser vivo é guiado pelo medo, ainda que passe a vida chamando esse impulso de coragem, esperança ou amor.
 
 Após o impasse entre Luceat e Tenebris, Timor voltou sua natureza contra os filhos dos Luceat. Invejando a criação das almas concedidas por Requiem, foi o primeiro entre os Tenebris a criar uma raça nascida diretamente de sua própria essência: as Sombras.
