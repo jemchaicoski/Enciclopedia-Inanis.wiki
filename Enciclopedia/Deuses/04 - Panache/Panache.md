@@ -1,3 +1,5 @@
+<img width="571" height="1000" alt="Panache" src="https://github.com/user-attachments/assets/0c20fcdf-8dc6-45ee-a811-1cf15dd01161" />
+
 Panache é a manifestação primordial da esperança, da aventura e da liberdade. Entre todos os Luceat, é o mais irresponsável aos olhos dos demais deuses, não por negligência ou incapacidade, mas por escolha. Após criar os Astros e estabelecer seu lugar no firmamento, recusou-se a assumir qualquer papel permanente na administração de sua criação. Para Panache, uma criação verdadeiramente grandiosa deve ser capaz de existir sem depender continuamente de seu criador.
 
 Os Astros são sua maior criação. As estrelas, luas e constelações não existem apenas para iluminar a noite, mas para guiar aqueles que decidem abandonar o conforto em busca do desconhecido. Cada mortal possui um Destino, e esse Destino manifesta-se no céu como uma luz que pode ser percebida pelos Astros.
